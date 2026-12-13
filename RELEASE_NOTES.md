@@ -1,3 +1,17 @@
+<!-- weekly-highlights:2026-12-07:start -->
+## This week — 7–13 December 2026
+
+Based on main and published releases at the time of this update.
+
+- No new runtime changes or GitHub release during 7–13 December. Existing log-query behavior is unchanged.
+- The family release does not add new Log Insight APIs or platform compatibility evidence.
+
+### 中文
+
+- 12 月 7–13 日没有新的运行时代码变更或 GitHub Release，既有日志查询行为不变。
+- 本次家族发布没有新增 Log Insight API 或平台兼容性验收。
+<!-- weekly-highlights:2026-12-07:end -->
+
 ## v2.4.3 — Gemini extension packaging
 
 Released 2026-11-09.
