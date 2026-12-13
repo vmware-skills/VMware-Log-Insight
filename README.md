@@ -2,6 +2,17 @@
 
 # VMware-Log-Insight
 
+<!-- weekly-highlights:2026-12-07:start -->
+## This week — 7–13 December 2026
+
+Based on main and published releases at the time of this update.
+
+- No new runtime changes or GitHub release during 7–13 December. Existing log-query behavior is unchanged.
+- The family release does not add new Log Insight APIs or platform compatibility evidence.
+
+See [release notes](RELEASE_NOTES.md) for details.
+<!-- weekly-highlights:2026-12-07:end -->
+
 <a id="readme-overview"></a>
 
 Search and correlate infrastructure logs without changing the source system.
