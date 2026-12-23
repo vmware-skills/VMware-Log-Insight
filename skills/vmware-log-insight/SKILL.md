@@ -96,7 +96,7 @@ alarms (monitor) or metric anomalies (aria). This skill only reads the log store
 
 ## Usage Mode
 
-- **MCP** (in an agent): call `search_logs`/`aggregate_logs`, then pass results to vmware-debug. Primary mode.
+- **[MCP](https://github.com/vmware-skills/marketplace/blob/main/docs/mcp-guide.md)** (in an agent): call `search_logs`/`aggregate_logs`, then pass results to vmware-debug. Primary mode.
 - **CLI** (humans): `vmware-log-insight search -q "apd" -l 2h`.
 
 ## MCP Tools (7 — 7 read, 0 write)
